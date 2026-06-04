@@ -1,0 +1,676 @@
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:9:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:27:        .background(LoopixTheme.colors.panelBackground.copy(alpha = 0.8f))
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:32:                 color = if (dspLoad > 0.8f) LoopixTheme.colors.errorTitle else LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:33:                 style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:36:                 color = LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/PerformanceOverlay.kt:37:                 style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:35:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:55:    Column(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:60:                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:68:                    Icon(Icons.Filled.Close, contentDescription = "Close", tint = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:70:                Text("Drum Editor", style = LoopixTheme.typography.titleMedium, color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:73:                    Text(activeClip!!.name, style = LoopixTheme.typography.bodyMedium, color = LoopixTheme.colors.accentCyan)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:83:                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = "Prev Bar", tint = if (activeBarIndex > 0) LoopixTheme.colors.textPrimary else LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:88:                    style = LoopixTheme.typography.bodyMedium,
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:89:                    color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:97:                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = "Next Bar", tint = if (activeBarIndex < totalBars - 1) LoopixTheme.colors.textPrimary else LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:102:        HorizontalDivider(color = LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:153:            .background(LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:154:            .border(0.5.dp, LoopixTheme.colors.borderLight),
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:162:                .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:171:                style = LoopixTheme.typography.bodySmall,
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:172:                color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:184:                .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/DrumSequencerUI.kt:228:                        color = LoopixTheme.colors.surfaceHeader.copy(alpha = bgAlpha),
+app/src/main/java/com/example/ui/theme/LoopixTheme.kt:10:object LoopixTheme {
+app/src/main/java/com/example/ui/MixerUI.kt:41:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/MixerUI.kt:65:        .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/MixerUI.kt:72:                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/MixerUI.kt:78:            Text("MIXER", color = activeAccent, style = LoopixTheme.typography.topBarTitle)
+app/src/main/java/com/example/ui/MixerUI.kt:80:                Icon(Icons.Filled.Close, contentDescription = "Close Mixer", tint = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/MixerUI.kt:99:            Box(Modifier.padding(horizontal = 8.dp).width(2.dp).fillMaxHeight().background(LoopixTheme.colors.border))
+app/src/main/java/com/example/ui/MixerUI.kt:117:                    item { Box(Modifier.width(2.dp).fillMaxHeight().background(LoopixTheme.colors.border)) }
+app/src/main/java/com/example/ui/MixerUI.kt:129:                    item { Box(Modifier.width(2.dp).fillMaxHeight().background(LoopixTheme.colors.border)) }
+app/src/main/java/com/example/ui/MixerUI.kt:150:            .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/MixerUI.kt:151:            .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/MixerUI.kt:152:            .border(LoopixTheme.dimensions.border, LoopixTheme.colors.border, RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/MixerUI.kt:156:        Text("MASTER", color = LoopixTheme.colors.errorTitle, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MixerUI.kt:160:        Text("STEREO", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:180:            color = LoopixTheme.colors.errorTitle,
+app/src/main/java/com/example/ui/MixerUI.kt:200:            .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/MixerUI.kt:201:            .background(if (isSelected) track.color.copy(alpha = 0.12f) else LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/ui/MixerUI.kt:203:                if (isSelected) LoopixTheme.dimensions.thickBorder else LoopixTheme.dimensions.border,
+app/src/main/java/com/example/ui/MixerUI.kt:205:                RoundedCornerShape(LoopixTheme.dimensions.borderRadius)
+app/src/main/java/com/example/ui/MixerUI.kt:208:            .padding(LoopixTheme.spacing.md),
+app/src/main/java/com/example/ui/MixerUI.kt:211:        Text(track.name, color = track.color, style = LoopixTheme.typography.labelSmall, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+app/src/main/java/com/example/ui/MixerUI.kt:231:        Box(modifier = Modifier.fillMaxWidth().height(40.dp).background(LoopixTheme.colors.background, RoundedCornerShape(2.dp))) {
+app/src/main/java/com/example/ui/MixerUI.kt:265:        Box(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).border(1.dp, LoopixTheme.colors.borderLight).padding(2.dp).clickable { showOutputMenu = true }, contentAlignment = Alignment.Center) {
+app/src/main/java/com/example/ui/MixerUI.kt:267:            Text(outName, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+app/src/main/java/com/example/ui/MixerUI.kt:283:                .background(LoopixTheme.colors.background, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:284:                .border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.border, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:289:                Text("FX", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:292:                    Text("+", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MixerUI.kt:294:                    Text("$pluginCount", color = track.color, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MixerUI.kt:307:                .background(LoopixTheme.colors.background, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:308:                .border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.border, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:316:                Text("SND +", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:319:                Text("SND (${activeSends.size})", color = track.color, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:332:                title = { Text("Track Sends", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/MixerUI.kt:341:                                Text("Send ${sendLetter[i]}", color = LoopixTheme.colors.textSecondary, modifier = Modifier.width(60.dp))
+app/src/main/java/com/example/ui/MixerUI.kt:345:                                    Text(targetName, color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/MixerUI.kt:369:                containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/MixerUI.kt:386:                    .background(if (track.isSoloed) LoopixTheme.colors.warning else LoopixTheme.colors.background, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:390:                Text("S", color = if (track.isSoloed) Color.Black else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:396:                    .background(if (track.isMuted) LoopixTheme.colors.errorTitle else LoopixTheme.colors.background, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:400:                Text("M", color = if (track.isMuted) Color.White else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:423:        Text("CH ${track.mixerChannelBinding}", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MixerUI.kt:472:                .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/MixerUI.kt:477:        Box(Modifier.align(Alignment.TopCenter).offset(y=zeroDbY).width(12.dp).height(2.dp).background(LoopixTheme.colors.borderLight))
+app/src/main/java/com/example/ui/MixerUI.kt:485:                .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:486:                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/MixerUI.kt:487:                .border(1.dp, color, RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MixerUI.kt:489:            Box(Modifier.align(Alignment.Center).fillMaxWidth().height(2.dp).background(LoopixTheme.colors.textPrimary))
+app/src/main/java/com/example/ui/MixerUI.kt:505:            .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/MixerUI.kt:518:                            db >= -1f -> LoopixTheme.colors.errorTitle
+app/src/main/java/com/example/ui/MixerUI.kt:519:                            db >= -6f -> LoopixTheme.colors.warning
+app/src/main/java/com/example/ui/MixerUI.kt:520:                            else -> LoopixTheme.colors.active
+app/src/main/java/com/example/ui/MixerUI.kt:529:fun PanKnob(pan: Float, color: Color = LoopixTheme.colors.brand, onPanChange: (Float) -> Unit) {
+app/src/main/java/com/example/ui/MixerUI.kt:536:            .background(LoopixTheme.colors.background, RoundedCornerShape(16.dp))
+app/src/main/java/com/example/ui/MixerUI.kt:537:            .border(LoopixTheme.dimensions.border, LoopixTheme.colors.borderLight, RoundedCornerShape(16.dp))
+app/src/main/java/com/example/ui/MixerUI.kt:560:                color = LoopixTheme.colors.surfaceHeader,
+app/src/main/java/com/example/ui/MixerUI.kt:568:            val arcColor = if (safePan != 0f) color else LoopixTheme.colors.textPrimary
+app/src/main/java/com/example/ui/MixerUI.kt:583:                color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:27:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:301:            .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:313:        Text("PARAMETERS", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:420:                        checkedThumbColor = LoopixTheme.colors.brand,
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:421:                        checkedTrackColor = LoopixTheme.colors.brand.copy(alpha = 0.5f)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:425:                Text(paramDesc.name.uppercase(), color = LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:426:                Text(paramDesc.valueLabelDisplay(value), color = LoopixTheme.colors.textPrimary, fontSize = 9.sp, fontWeight = FontWeight.Medium)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:456:            .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:457:            .border(1.dp, LoopixTheme.colors.border, CircleShape)
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:482:                color = LoopixTheme.colors.accentCyan.copy(alpha = 0.2f),
+app/src/main/java/com/example/ui/PluginEditorFramework.kt:486:                color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/MasteringUI.kt:29:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/MasteringUI.kt:85:        color = LoopixTheme.colors.background.copy(alpha = 0.95f)
+app/src/main/java/com/example/ui/MasteringUI.kt:88:            Text("MASTER FX BROWSER", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/ui/MasteringUI.kt:93:                        Text(category.name, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall, modifier = Modifier.padding(top = 8.dp, bottom = 4.dp))
+app/src/main/java/com/example/ui/MasteringUI.kt:100:                                .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/MasteringUI.kt:105:                            Text(plugin.name, color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/MasteringUI.kt:197:    Box(modifier = Modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:202:                    .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/MasteringUI.kt:206:                Text("MASTERING SUITE", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/ui/MasteringUI.kt:211:                        Text(presetName, color = LoopixTheme.colors.textSecondary, fontSize = 12.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:219:                }, colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.brand)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:227:                }, colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.active)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:232:                Button(onClick = onClose, colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surface)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:233:                    Text("Close", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/MasteringUI.kt:240:                    Box(modifier = Modifier.weight(1.5f).fillMaxWidth().clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.panelBackground)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:243:                                Text("ADVANCED ANALYZER SYSTEM", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringUI.kt:245:                                    Text("Reference Track", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:250:                                        colors = SwitchDefaults.colors(checkedThumbColor = LoopixTheme.colors.brand)
+app/src/main/java/com/example/ui/MasteringUI.kt:265:                                        color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/MasteringUI.kt:275:                        Column(modifier = Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.panelBackground).padding(8.dp)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:276:                            Text("LOUDNESS", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringUI.kt:279:                                Text("INTEGRATED LUFS", color = LoopixTheme.colors.textPrimary, fontSize = 12.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:280:                                Text(String.format("%.1f", currentLufs), color = LoopixTheme.colors.brand)
+app/src/main/java/com/example/ui/MasteringUI.kt:283:                                Text("SHORT-TERM LUFS", color = LoopixTheme.colors.textPrimary, fontSize = 12.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:284:                                Text(String.format("%.1f", currentLufs), color = LoopixTheme.colors.brand)
+app/src/main/java/com/example/ui/MasteringUI.kt:287:                                Text("TRUE PEAK", color = LoopixTheme.colors.textPrimary, fontSize = 12.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:288:                                Text(String.format("%.1f dB", currentPeak), color = if (currentPeak > -0.1f) Color.Red else LoopixTheme.colors.active)
+app/src/main/java/com/example/ui/MasteringUI.kt:292:                        Column(modifier = Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.panelBackground).padding(8.dp)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:293:                            Text("STEREO & PHASE", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringUI.kt:295:                            Text("PHASE CORRELATION: ${String.format("%.2f", correlation)}", color = if (correlation < 0f) Color.Red else LoopixTheme.colors.brand, fontSize = 14.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:296:                            Text(if (correlation < 0f) "OUT OF PHASE" else "IN PHASE", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:298:                            Text("DYNAMIC RANGE: ${String.format("%.1f", masteringEngine.loudness.dynamicRange.value)} dB", color = LoopixTheme.colors.brand, fontSize = 14.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:304:                Column(modifier = Modifier.weight(1f).fillMaxHeight().clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.surface).padding(8.dp)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:305:                    Text("MASTER FX CHAIN", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringUI.kt:317:                                    .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MasteringUI.kt:318:                                    .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/MasteringUI.kt:319:                                    .border(LoopixTheme.dimensions.border, if (plugin.isBypassed) LoopixTheme.colors.border else LoopixTheme.colors.brand.copy(alpha = 0.7f), RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/MasteringUI.kt:361:                                        Text(plugin.name, color = if (plugin.isBypassed) LoopixTheme.colors.textSecondary else LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/MasteringUI.kt:362:                                        Text(if (plugin.isBypassed) "Bypassed • Tap to edit" else "Active • Tap to edit • Long press to reorder", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/MasteringUI.kt:371:                                            Text(if (plugin.isBypassed) "ENABLE" else "BYPASS", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:378:                                            Text("X", color = LoopixTheme.colors.errorTitle, fontSize = 12.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:404:                                    Box(modifier = Modifier.fillMaxWidth().padding(8.dp).background(LoopixTheme.colors.panelBackground)) {
+app/src/main/java/com/example/ui/MasteringUI.kt:405:                                        Text("Advanced controls visible", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/MasteringUI.kt:416:                                .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/MasteringUI.kt:417:                                .border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.brand.copy(alpha = 0.5f), RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/MasteringUI.kt:422:                                Text("+ ADD MASTER FX", color = LoopixTheme.colors.brand.copy(alpha = 0.8f), style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PianoRollUI.kt:30:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/PianoRollUI.kt:82:        Box(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background), contentAlignment = Alignment.Center) {
+app/src/main/java/com/example/ui/PianoRollUI.kt:83:            Text("No Clip Selected", color = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/PianoRollUI.kt:121:    Column(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.surface)) {
+app/src/main/java/com/example/ui/PianoRollUI.kt:124:            modifier = Modifier.fillMaxWidth().height(LoopixTheme.dimensions.topBarHeight).background(LoopixTheme.colors.surfaceHeader).padding(8.dp),
+app/src/main/java/com/example/ui/PianoRollUI.kt:128:            Button(onClick = onClose, colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.panelBackground)) { Text("Back", color = LoopixTheme.colors.textPrimary) }
+app/src/main/java/com/example/ui/PianoRollUI.kt:426:                    .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/PianoRollUI.kt:447:                                cornerRadius = CornerRadius(LoopixTheme.dimensions.borderRadiusSmall.toPx(), LoopixTheme.dimensions.borderRadiusSmall.toPx())
+app/src/main/java/com/example/ui/PianoRollUI.kt:453:                                    color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/PianoRollUI.kt:457:                                    cornerRadius = CornerRadius(LoopixTheme.dimensions.borderRadiusSmall.toPx(), LoopixTheme.dimensions.borderRadiusSmall.toPx())
+app/src/main/java/com/example/ui/PianoRollUI.kt:463:                                    color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/PianoRollUI.kt:466:                                    cornerRadius = CornerRadius(LoopixTheme.dimensions.borderRadiusSmall.toPx(), 0f)
+app/src/main/java/com/example/ui/PianoRollUI.kt:469:                                    color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/PianoRollUI.kt:472:                                    cornerRadius = CornerRadius(0f, LoopixTheme.dimensions.borderRadiusSmall.toPx())
+app/src/main/java/com/example/ui/PianoRollUI.kt:553:        Row(modifier = Modifier.fillMaxWidth().height(80.dp).background(LoopixTheme.colors.panelBackground).border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.border)) {
+app/src/main/java/com/example/ui/PianoRollUI.kt:554:            Box(Modifier.width(60.dp).fillMaxHeight().background(LoopixTheme.colors.surfaceHeader), contentAlignment = Alignment.Center) {
+app/src/main/java/com/example/ui/PianoRollUI.kt:555:                Text("Vel", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PianoRollUI.kt:611:                        val color = if (note.isSelected) LoopixTheme.colors.textPrimary else activeTrackColor
+app/src/main/java/com/example/ui/PianoRollUI.kt:641:            containerColor = if (isSelected) activeTrackColor else LoopixTheme.colors.panelBackground,
+app/src/main/java/com/example/ui/PianoRollUI.kt:642:            contentColor = if (isSelected) Color.Black else LoopixTheme.colors.textPrimary
+app/src/main/java/com/example/ui/PianoRollUI.kt:644:        shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall)
+app/src/main/java/com/example/ui/PianoRollUI.kt:653:    Canvas(modifier = Modifier.fillMaxSize().background(LoopixTheme.colors.surfaceHeader)) {
+app/src/main/java/com/example/ui/PianoRollUI.kt:664:            val baseColor = if (isBlack) LoopixTheme.colors.panelBackground else LoopixTheme.colors.textPrimary
+app/src/main/java/com/example/ui/PianoRollUI.kt:697:                color = LoopixTheme.colors.background,
+app/src/main/java/com/example/ui/PianoRollUI.kt:727:                    LoopixTheme.colors.surfaceHeader
+app/src/main/java/com/example/ui/PianoRollUI.kt:729:                    LoopixTheme.colors.background
+app/src/main/java/com/example/ui/PianoRollUI.kt:740:                    color = LoopixTheme.colors.borderLight.copy(alpha = 0.5f),
+app/src/main/java/com/example/ui/PianoRollUI.kt:769:                val color = if (isBar) LoopixTheme.colors.borderLight else if (isBeat) LoopixTheme.colors.border else LoopixTheme.colors.border.copy(alpha = 0.3f)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:16:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/MasteringFXUI.kt:52:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:53:        Text("PARAMETRIC EQ", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:57:        Box(modifier = Modifier.fillMaxWidth().height(100.dp).clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.surfaceHeader)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:72:                drawPath(path = path, color = LoopixTheme.colors.brand, style = Stroke(width = 2.dp.toPx()))
+app/src/main/java/com/example/ui/MasteringFXUI.kt:100:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:101:        Text("COMPRESSION DYNAMICS", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:105:        Box(modifier = Modifier.fillMaxWidth().height(100.dp).clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.surfaceHeader)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:118:                drawPath(path = path, color = LoopixTheme.colors.brand, style = Stroke(width = 3.dp.toPx()))
+app/src/main/java/com/example/ui/MasteringFXUI.kt:119:                drawCircle(color = LoopixTheme.colors.brand, radius = 4.dp.toPx(), center = Offset(threshX, threshY))
+app/src/main/java/com/example/ui/MasteringFXUI.kt:149:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:150:        Text("MAXIMIZER", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:169:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:170:        Text("SATURATION / EXCITER", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:190:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:191:        Text("STEREO IMAGER", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:194:        Box(modifier = Modifier.fillMaxWidth().height(100.dp).clip(RoundedCornerShape(8.dp)).background(LoopixTheme.colors.surfaceHeader)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:202:                    color = LoopixTheme.colors.accentCyan.copy(alpha = 0.3f),
+app/src/main/java/com/example/ui/MasteringFXUI.kt:210:                drawLine(color = LoopixTheme.colors.border, start = center, end = Offset(center.x, 0f), strokeWidth = 1.dp.toPx())
+app/src/main/java/com/example/ui/MasteringFXUI.kt:234:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:235:        Text("MULTIBAND COMPRESSOR", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/MasteringFXUI.kt:257:    Column(modifier = Modifier.fillMaxWidth().background(LoopixTheme.colors.background).padding(16.dp)) {
+app/src/main/java/com/example/ui/MasteringFXUI.kt:258:        Text("DYNAMIC EQ", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:28:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/PluginVisualizer.kt:49:            .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:122:                    color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/PluginVisualizer.kt:174:                    color = LoopixTheme.colors.errorTitle,
+app/src/main/java/com/example/ui/PluginVisualizer.kt:206:        Text("GATE STATUS", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:208:        val color = if (gateState > 0.5f) LoopixTheme.colors.accentLime else LoopixTheme.colors.border
+app/src/main/java/com/example/ui/PluginVisualizer.kt:305:                    color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:338:            color = LoopixTheme.colors.brand,
+app/src/main/java/com/example/ui/PluginVisualizer.kt:342:        val nodeColor = LoopixTheme.colors.textPrimary
+app/src/main/java/com/example/ui/PluginVisualizer.kt:347:            drawCircle(color = LoopixTheme.colors.background, radius = 4.dp.toPx(), center = Offset(x, y))
+app/src/main/java/com/example/ui/PluginVisualizer.kt:394:                    color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:407:                color = LoopixTheme.colors.accentCyan.copy(alpha = 0.8f * (currentH / h)),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:456:                    color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:470:            color = LoopixTheme.colors.brand.copy(alpha = 0.5f)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:514:                    color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:526:            color = LoopixTheme.colors.accentCyan.copy(alpha = 0.3f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:552:            color = LoopixTheme.colors.errorTitle,
+app/src/main/java/com/example/ui/PluginVisualizer.kt:594:                    color = LoopixTheme.colors.brand,
+app/src/main/java/com/example/ui/PluginVisualizer.kt:601:            Text("LOW", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:602:            Text("L.MID", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:603:            Text("H.MID", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:604:            Text("HIGH", color = LoopixTheme.colors.textSecondary, fontSize = 10.sp)
+app/src/main/java/com/example/ui/PluginVisualizer.kt:645:                    color = LoopixTheme.colors.brand.copy(alpha = 0.7f),
+app/src/main/java/com/example/ui/PluginVisualizer.kt:661:        Text("GR", color = LoopixTheme.colors.textSecondary, fontSize = 8.sp, modifier = Modifier.align(Alignment.CenterHorizontally))
+app/src/main/java/com/example/ui/PluginVisualizer.kt:669:                    .background(LoopixTheme.colors.errorTitle)
+app/src/main/java/com/example/ui/ModularRackUI.kt:36:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/ModularRackUI.kt:50:        Box(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background), contentAlignment = Alignment.Center) {
+app/src/main/java/com/example/ui/ModularRackUI.kt:51:            Text("Select a track to view its Modular Rack", color = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ModularRackUI.kt:56:    Box(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/ui/ModularRackUI.kt:62:                    .height(LoopixTheme.dimensions.topBarHeight)
+app/src/main/java/com/example/ui/ModularRackUI.kt:63:                    .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ModularRackUI.kt:71:                    style = LoopixTheme.typography.topBarTitle
+app/src/main/java/com/example/ui/ModularRackUI.kt:74:                    Icon(Icons.Filled.Close, contentDescription = "Close Rack", tint = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ModularRackUI.kt:91:                    color = LoopixTheme.colors.accentOrange,
+app/src/main/java/com/example/ui/ModularRackUI.kt:106:                    color = LoopixTheme.colors.accentPurple,
+app/src/main/java/com/example/ui/ModularRackUI.kt:121:                    color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/ModularRackUI.kt:169:            .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:170:            .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ModularRackUI.kt:171:            .border(LoopixTheme.dimensions.border, LoopixTheme.colors.border, RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:174:        Text(title, color = color, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ModularRackUI.kt:187:                    style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/ui/ModularRackUI.kt:219:                .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:220:                .border(LoopixTheme.dimensions.thinBorder, color.copy(alpha = 0.5f), RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:227:                Text("ADD PLUGIN", color = color.copy(alpha = 0.8f), style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ModularRackUI.kt:271:            .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/ModularRackUI.kt:272:            .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ModularRackUI.kt:273:            .border(LoopixTheme.dimensions.border, if (plugin.isBypassed) LoopixTheme.colors.border else color.copy(alpha = 0.7f), RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall))
+app/src/main/java/com/example/ui/ModularRackUI.kt:295:                Text(plugin.name, color = if (plugin.isBypassed) LoopixTheme.colors.textSecondary else LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/ModularRackUI.kt:296:                Text(if (plugin.isBypassed) "Bypassed • Tap to edit" else "Active • Tap to edit", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/ModularRackUI.kt:301:                    Icon(Icons.Filled.MoreVert, contentDescription = "Menu", tint = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ModularRackUI.kt:306:                    modifier = Modifier.background(LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/ui/ModularRackUI.kt:310:                            text = { Text("Move Up", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ModularRackUI.kt:316:                            text = { Text("Move Down", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ModularRackUI.kt:321:                        text = { Text(if (plugin.isBypassed) "Enable" else "Bypass", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ModularRackUI.kt:325:                        text = { Text("Remove Plugin", color = LoopixTheme.colors.errorTitle) },
+app/src/main/java/com/example/ui/ModularRackUI.kt:361:                        .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/ModularRackUI.kt:365:                Text("WAVEFORM SELECTOR", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.labelMini)
+app/src/main/java/com/example/ui/ModularRackUI.kt:378:                                .background(if (waveformIdx == idx) LoopixTheme.colors.brand else LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ModularRackUI.kt:387:                                color = if (waveformIdx == idx) Color.Black else LoopixTheme.colors.textPrimary, 
+app/src/main/java/com/example/ui/ModularRackUI.kt:409:                            accentColor = LoopixTheme.colors.accentPurple
+app/src/main/java/com/example/ui/ModularRackUI.kt:421:                            accentColor = LoopixTheme.colors.accentPurple
+app/src/main/java/com/example/ui/ModularRackUI.kt:436:                            accentColor = LoopixTheme.colors.accentCyan
+app/src/main/java/com/example/ui/ModularRackUI.kt:448:                            accentColor = LoopixTheme.colors.accentCyan
+app/src/main/java/com/example/ui/ModularRackUI.kt:464:                                accentColor = LoopixTheme.colors.accentOrange
+app/src/main/java/com/example/ui/ModularRackUI.kt:476:                                accentColor = LoopixTheme.colors.accentOrange
+app/src/main/java/com/example/ui/ModularRackUI.kt:493:                            accentColor = LoopixTheme.colors.accentOrange
+app/src/main/java/com/example/ui/ModularRackUI.kt:510:                            accentColor = LoopixTheme.colors.accentOrange
+app/src/main/java/com/example/ui/ModularRackUI.kt:522:                            accentColor = LoopixTheme.colors.accentOrange
+app/src/main/java/com/example/ui/ModularRackUI.kt:631:                .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:632:                .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/ModularRackUI.kt:633:                .border(LoopixTheme.dimensions.border, LoopixTheme.colors.borderLight, RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ModularRackUI.kt:640:                    .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ModularRackUI.kt:643:                Text("BROWSER: ${type.name}", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/ui/ModularRackUI.kt:653:                                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ModularRackUI.kt:656:                            Text(category.name, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ModularRackUI.kt:658:                        HorizontalDivider(color = LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/ModularRackUI.kt:667:                            Text(plugin.name, color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/ModularRackUI.kt:669:                        HorizontalDivider(color = LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:26:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:82:            .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:106:                        .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:107:                        .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:139:                            color = LoopixTheme.colors.border.copy(alpha = 0.6f),
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:147:                        color = LoopixTheme.colors.textSecondary.copy(alpha = 0.6f),
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:148:                        style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:158:                        .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:159:                        .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:191:                        color = LoopixTheme.colors.textSecondary.copy(alpha = 0.6f),
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:192:                        style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:211:                    .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:212:                    .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:245:                        color = LoopixTheme.colors.borderLight,
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:283:                    .background(LoopixTheme.colors.background, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/FullscreenKeyboardPanel.kt:284:                    .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/DawControls.kt:28:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/DawControls.kt:54:    accentColor: Color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/DawControls.kt:84:            title = { Text("Edit ${label.uppercase()}", color = LoopixTheme.colors.textPrimary, fontSize = 13.sp, fontWeight = FontWeight.Bold) },
+app/src/main/java/com/example/ui/DawControls.kt:87:                    Text("Enter value (${valueRange.start} - ${valueRange.endInclusive})", color = LoopixTheme.colors.textSecondary, fontSize = 11.sp)
+app/src/main/java/com/example/ui/DawControls.kt:108:                TextButton(onClick = { showEditDialog = false }) { Text("Cancel", color = LoopixTheme.colors.textSecondary) }
+app/src/main/java/com/example/ui/DawControls.kt:121:                color = LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/DawControls.kt:200:                    color = LoopixTheme.colors.surfaceHeader,
+app/src/main/java/com/example/ui/DawControls.kt:243:                drawCircle(color = LoopixTheme.colors.panelBackground, radius = innerR)
+app/src/main/java/com/example/ui/DawControls.kt:244:                drawCircle(color = LoopixTheme.colors.border, radius = innerR, style = Stroke(width = 1.dp.toPx()))
+app/src/main/java/com/example/ui/DawControls.kt:290:    accentColor: Color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/DawControls.kt:302:            Text(label.uppercase(), color = LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/ui/DawControls.kt:306:                Text(label.uppercase(), color = LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/ui/DawControls.kt:315:                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/DawControls.kt:316:                .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/ui/ArrangementUI.kt:40:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/ArrangementUI.kt:63:    val screenWidthPx = with(density) { screenWidth.dp.toPx() } - with(density) { LoopixTheme.dimensions.trackHeaderWidth.toPx() }
+app/src/main/java/com/example/ui/ArrangementUI.kt:103:    Column(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/ui/ArrangementUI.kt:116:                            val trackHeaderPx = with(density) { LoopixTheme.dimensions.trackHeaderWidth.toPx() }
+app/src/main/java/com/example/ui/ArrangementUI.kt:132:                            val trackHeaderPx = with(density) { LoopixTheme.dimensions.trackHeaderWidth.toPx() }
+app/src/main/java/com/example/ui/ArrangementUI.kt:161:                    .width(LoopixTheme.dimensions.trackHeaderWidth)
+app/src/main/java/com/example/ui/ArrangementUI.kt:163:                    .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ArrangementUI.kt:164:                    .border(LoopixTheme.dimensions.border, LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/ArrangementUI.kt:168:                    modifier = Modifier.height(30.dp).fillMaxWidth().background(LoopixTheme.colors.background),
+app/src/main/java/com/example/ui/ArrangementUI.kt:182:                            color = LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/ArrangementUI.kt:183:                            style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/ui/ArrangementUI.kt:198:                                val c = if (isSnapEnabled) LoopixTheme.colors.accentCyan else LoopixTheme.colors.textSecondary
+app/src/main/java/com/example/ui/ArrangementUI.kt:216:                                        text = { Text(mode.label, color = if(snapMode == mode) LoopixTheme.colors.accentCyan else LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:291:                            Icon(Icons.Filled.Add, contentDescription = "Add", tint = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ArrangementUI.kt:293:                            Text("Add Channel", color = LoopixTheme.colors.textSecondary, fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+app/src/main/java/com/example/ui/ArrangementUI.kt:486:                                    color = LoopixTheme.colors.textPrimary.copy(alpha = 0.2f),
+app/src/main/java/com/example/ui/ArrangementUI.kt:491:                                    color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/ArrangementUI.kt:509:                    title = { Text("Clip Options", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:512:                            val btnColors = androidx.compose.material3.ButtonDefaults.textButtonColors(contentColor = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/ArrangementUI.kt:523:                            androidx.compose.material3.TextButton(onClick = { showClipMenuFor = null; engine.clipInteractionEngine.deleteSelectedClips() }, colors = androidx.compose.material3.ButtonDefaults.textButtonColors(contentColor = LoopixTheme.colors.errorTitle)) { Text("Delete") }
+app/src/main/java/com/example/ui/ArrangementUI.kt:529:                    containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:538:                    title = { Text("Track: ${track.name}", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:542:                            val btnColors = androidx.compose.material3.ButtonDefaults.textButtonColors(contentColor = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/ArrangementUI.kt:561:                            androidx.compose.material3.TextButton(onClick = { showTrackMenuFor = null; trackToDeleteId = track.id }, colors = androidx.compose.material3.ButtonDefaults.textButtonColors(contentColor = LoopixTheme.colors.errorTitle)) { Text("Delete Channel") }
+app/src/main/java/com/example/ui/ArrangementUI.kt:567:                    containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:578:                        title = { Text("Error", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:580:                            Text("Master Channel cannot be deleted.", color = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ArrangementUI.kt:583:                            androidx.compose.material3.TextButton(onClick = { trackToDeleteId = null }) { Text("OK", color = LoopixTheme.colors.textPrimary) }
+app/src/main/java/com/example/ui/ArrangementUI.kt:585:                        containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:590:                        title = { Text("Delete Channel?", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:592:                            Text("This will permanently remove:\n\n✓ Channel\n✓ Clips\n✓ Automation\n✓ Plugin Rack\n✓ Mixer Strip Assignments", color = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/ui/ArrangementUI.kt:598:                            }) { Text("Delete", color = LoopixTheme.colors.errorTitle) }
+app/src/main/java/com/example/ui/ArrangementUI.kt:603:                        containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:612:                title = { Text("Rename Track", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:619:                            focusedTextColor = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/ArrangementUI.kt:620:                            unfocusedTextColor = LoopixTheme.colors.textPrimary
+app/src/main/java/com/example/ui/ArrangementUI.kt:633:                containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:640:                title = { Text("Choose Color", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:663:                containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:784:                else if (track.isArmed) LoopixTheme.colors.errorTitle.copy(alpha = 0.08f) 
+app/src/main/java/com/example/ui/ArrangementUI.kt:785:                else LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/ArrangementUI.kt:788:                if (isSelected) LoopixTheme.dimensions.thickBorder else LoopixTheme.dimensions.thinBorder,
+app/src/main/java/com/example/ui/ArrangementUI.kt:789:                if (isSelected) trackAccent else LoopixTheme.colors.border
+app/src/main/java/com/example/ui/ArrangementUI.kt:819:            Text("⋮⋮", color = LoopixTheme.colors.textSecondary, fontSize = 16.sp)
+app/src/main/java/com/example/ui/ArrangementUI.kt:842:                    Text(text = track.name, color = LoopixTheme.colors.textPrimary, maxLines = 1, overflow = TextOverflow.Ellipsis, style = LoopixTheme.typography.bodySmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:843:                    Text(text = track.type.name, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:850:                            .background(if (track.isArmed) LoopixTheme.colors.errorTitle.copy(alpha = 0.8f) else LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ArrangementUI.kt:854:                        Text("●", color = if (track.isArmed) Color.White else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:860:                            .background(if (track.isMuted) LoopixTheme.colors.errorTitle.copy(alpha = 0.8f) else LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ArrangementUI.kt:864:                        Text("M", color = if (track.isMuted) Color.White else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:870:                            .background(if (track.isSoloed) LoopixTheme.colors.accentCyan.copy(alpha = 0.8f) else LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ArrangementUI.kt:874:                        Text("S", color = if (track.isSoloed) Color.Black else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:898:                Box(modifier = Modifier.fillMaxWidth(0.9f).height(2.dp).background(LoopixTheme.colors.border))
+app/src/main/java/com/example/ui/ArrangementUI.kt:901:                    Text("◄", color = LoopixTheme.colors.textSecondary, fontSize = 8.sp)
+app/src/main/java/com/example/ui/ArrangementUI.kt:902:                    Text("►", color = LoopixTheme.colors.textSecondary, fontSize = 8.sp)
+app/src/main/java/com/example/ui/ArrangementUI.kt:929:            .background(LoopixTheme.colors.surface),
+app/src/main/java/com/example/ui/ArrangementUI.kt:947:            .border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/ArrangementUI.kt:948:            .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ArrangementUI.kt:953:        Text(text = target.targetType.name, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/ArrangementUI.kt:979:            .border(LoopixTheme.dimensions.thinBorder, LoopixTheme.colors.border)
+app/src/main/java/com/example/ui/ArrangementUI.kt:980:            .background(LoopixTheme.colors.surfaceHeader.copy(alpha=0.5f))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1001:                    .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1002:                    .background(LoopixTheme.colors.panelBackground.copy(alpha = 0.8f))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1003:                    .border(1.dp, LoopixTheme.colors.borderLight, RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1097:                            drawCircle(color = LoopixTheme.colors.textPrimary, radius = 3.dp.toPx(), center = androidx.compose.ui.geometry.Offset(px, py))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1128:            .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/ArrangementUI.kt:1175:                    val tickColor = if (isBar) LoopixTheme.colors.textSecondary else LoopixTheme.colors.borderLight
+app/src/main/java/com/example/ui/ArrangementUI.kt:1213:                        color = LoopixTheme.colors.accentCyan.copy(alpha = 0.2f),
+app/src/main/java/com/example/ui/ArrangementUI.kt:1219:                        color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/ArrangementUI.kt:1226:                        color = LoopixTheme.colors.accentCyan,
+app/src/main/java/com/example/ui/ArrangementUI.kt:1327:            .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/ArrangementUI.kt:1329:                LoopixTheme.dimensions.thinBorder,
+app/src/main/java/com/example/ui/ArrangementUI.kt:1330:                LoopixTheme.colors.border
+app/src/main/java/com/example/ui/ArrangementUI.kt:1408:            .clip(RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1410:            .border(if (isSelected) 2.dp else 1.dp, color, RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1639:            color = LoopixTheme.colors.textPrimary, 
+app/src/main/java/com/example/ui/ArrangementUI.kt:1640:            style = LoopixTheme.typography.labelSmall, 
+app/src/main/java/com/example/ui/ArrangementUI.kt:1670:        modifier = Modifier.background(LoopixTheme.colors.panelBackground).width(240.dp)
+app/src/main/java/com/example/ui/ArrangementUI.kt:1672:        androidx.compose.material3.Text("INSTRUMENTS", style = LoopixTheme.typography.labelSmall, color = LoopixTheme.colors.textSecondary, modifier = Modifier.padding(12.dp, 8.dp))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1674:            text = { Text("Instrument Track", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:1679:            text = { Text("Drum Sequencer Track", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:1686:        androidx.compose.material3.HorizontalDivider(color = LoopixTheme.colors.borderLight)
+app/src/main/java/com/example/ui/ArrangementUI.kt:1688:        androidx.compose.material3.Text("RECORDING", style = LoopixTheme.typography.labelSmall, color = LoopixTheme.colors.textSecondary, modifier = Modifier.padding(12.dp, 8.dp))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1690:            text = { Text("Audio Track", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:1694:        androidx.compose.material3.HorizontalDivider(color = LoopixTheme.colors.borderLight)
+app/src/main/java/com/example/ui/ArrangementUI.kt:1696:        androidx.compose.material3.Text("ROUTING", style = LoopixTheme.typography.labelSmall, color = LoopixTheme.colors.textSecondary, modifier = Modifier.padding(12.dp, 8.dp))
+app/src/main/java/com/example/ui/ArrangementUI.kt:1698:            text = { Text("Group Bus", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium) },
+app/src/main/java/com/example/ui/ArrangementUI.kt:1703:            text = { Text("FX Return", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium) },
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:21:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:93:                .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:94:                .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:110:                            color = LoopixTheme.colors.brand,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:111:                            style = LoopixTheme.typography.titleMedium,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:116:                            color = LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:117:                            style = LoopixTheme.typography.labelSmall
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:122:                        colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surface)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:124:                        Text("Close", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:178:                                color = LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:179:                                style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:253:            .background(LoopixTheme.colors.surface, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:254:            .border(1.dp, LoopixTheme.colors.borderLight, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:258:        Text(title, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:266:        Text(label, color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:267:        Text(value, color = LoopixTheme.colors.active, style = LoopixTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:274:        Text(label, color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:281:                        .background(if (isSelected) LoopixTheme.colors.brand else LoopixTheme.colors.background, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:287:                        color = if (isSelected) Color.White else LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:288:                        style = LoopixTheme.typography.labelSmall
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:300:            Text(label, color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:301:            Text(description, color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/ui/PerformanceSettingsPanel.kt:308:                checkedTrackColor = LoopixTheme.colors.brand
+app/src/main/java/com/example/ui/MidiContextMenu.kt:13:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/MidiContextMenu.kt:35:            .background(LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/ui/MidiContextMenu.kt:68:        color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/DawWorkspace.kt:24:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/ui/DawWorkspace.kt:154:                .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/DawWorkspace.kt:166:                        .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:167:                        .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:179:                            style = LoopixTheme.typography.titleMedium,
+app/src/main/java/com/example/ui/DawWorkspace.kt:186:                                .background(LoopixTheme.colors.textSecondary, shape = androidx.compose.foundation.shape.CircleShape)
+app/src/main/java/com/example/ui/DawWorkspace.kt:191:                            style = LoopixTheme.typography.bodyMedium,
+app/src/main/java/com/example/ui/DawWorkspace.kt:205:                                .background(LoopixTheme.colors.surface, RoundedCornerShape(16.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:206:                                .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(16.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:211:                                tint = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/ui/DawWorkspace.kt:250:    BoxWithConstraints(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/ui/DawWorkspace.kt:319:                            .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/DawWorkspace.kt:328:                        Box(modifier = Modifier.align(Alignment.Center).fillMaxHeight(0.2f).width(2.dp).background(LoopixTheme.colors.borderLight))
+app/src/main/java/com/example/ui/DawWorkspace.kt:350:                        .background(LoopixTheme.colors.background)
+app/src/main/java/com/example/ui/DawWorkspace.kt:358:                    Box(modifier = Modifier.align(Alignment.Center).fillMaxWidth(0.2f).height(2.dp).background(LoopixTheme.colors.borderLight))
+app/src/main/java/com/example/ui/DawWorkspace.kt:361:                Box(modifier = Modifier.fillMaxWidth().height(bottomPanelHeight).background(LoopixTheme.colors.panelBackground)) {
+app/src/main/java/com/example/ui/DawWorkspace.kt:427:            .height(LoopixTheme.dimensions.topBarHeight)
+app/src/main/java/com/example/ui/DawWorkspace.kt:428:            .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/ui/DawWorkspace.kt:435:            Text("LOOPIX", color = activeAccent, style = LoopixTheme.typography.topBarTitle, modifier = Modifier.clickable { projectMenuExpanded = true }.padding(4.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:439:                modifier = Modifier.background(LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/ui/DawWorkspace.kt:442:                    text = { Text("Save Project", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:452:                    text = { Text("Load Project", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:462:                    text = { Text("Export Project...", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:469:                    text = { Text("Performance Settings", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:482:        Row(modifier = Modifier.background(LoopixTheme.colors.background, shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadius)).padding(2.dp)) {
+app/src/main/java/com/example/ui/DawWorkspace.kt:496:                activeColor = LoopixTheme.colors.active,
+app/src/main/java/com/example/ui/DawWorkspace.kt:502:                activeColor = LoopixTheme.colors.errorTitle,
+app/src/main/java/com/example/ui/DawWorkspace.kt:521:                .background(LoopixTheme.colors.background, shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadius))
+app/src/main/java/com/example/ui/DawWorkspace.kt:526:            Text(text = "${project.bpm.toInt()} BPM", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/DawWorkspace.kt:531:                title = { Text("Set BPM", color = LoopixTheme.colors.textPrimary) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:546:                containerColor = LoopixTheme.colors.panelBackground
+app/src/main/java/com/example/ui/DawWorkspace.kt:553:        Row(modifier = Modifier.background(LoopixTheme.colors.background, shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadius)).padding(2.dp)) {
+app/src/main/java/com/example/ui/DawWorkspace.kt:595:        PerformanceOverlay(modifier = Modifier.height(LoopixTheme.dimensions.topBarHeight - 16.dp))
+app/src/main/java/com/example/ui/DawWorkspace.kt:606:fun TopBarIconButton(text: String, isActive: Boolean, activeColor: Color = LoopixTheme.colors.textPrimary, onClick: () -> Unit) {
+app/src/main/java/com/example/ui/DawWorkspace.kt:611:                if (isActive) LoopixTheme.colors.borderLight else Color.Transparent,
+app/src/main/java/com/example/ui/DawWorkspace.kt:612:                shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall)
+app/src/main/java/com/example/ui/DawWorkspace.kt:618:            color = if (isActive) activeColor else LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/DawWorkspace.kt:619:            style = LoopixTheme.typography.labelSmall
+app/src/main/java/com/example/ui/DawWorkspace.kt:630:                if (isActive) LoopixTheme.colors.borderLight else Color.Transparent,
+app/src/main/java/com/example/ui/DawWorkspace.kt:631:                shape = androidx.compose.foundation.shape.RoundedCornerShape(LoopixTheme.dimensions.borderRadiusSmall)
+app/src/main/java/com/example/ui/DawWorkspace.kt:637:            color = if (isActive) LoopixTheme.colors.textPrimary else LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/ui/DawWorkspace.kt:638:            style = LoopixTheme.typography.labelSmall
+app/src/main/java/com/example/ui/DawWorkspace.kt:660:        containerColor = LoopixTheme.colors.panelBackground,
+app/src/main/java/com/example/ui/DawWorkspace.kt:661:        title = { Text("Export Project", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.titleMedium) },
+app/src/main/java/com/example/ui/DawWorkspace.kt:665:                    Text("Select export type:", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.bodyMedium)
+app/src/main/java/com/example/ui/DawWorkspace.kt:668:                        Text("Audio Formats", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/ui/DawWorkspace.kt:671:                            Button(onClick = { selectedFormat = ExportEngine.ExportFormat.WAV }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("WAV") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:672:                            Button(onClick = { selectedFormat = ExportEngine.ExportFormat.FLAC }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("FLAC") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:675:                            Button(onClick = { selectedFormat = ExportEngine.ExportFormat.MP3 }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("MP3") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:676:                            Button(onClick = { selectedFormat = ExportEngine.ExportFormat.OGG }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("OGG") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:679:                        HorizontalDivider(color = LoopixTheme.colors.borderLight)
+app/src/main/java/com/example/ui/DawWorkspace.kt:681:                        Text("Other Formats", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/ui/DawWorkspace.kt:683:                            Button(onClick = { onExportMidi() }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("MIDI") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:684:                            Button(onClick = { onExportZip() }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = LoopixTheme.colors.textPrimary)) { Text("ZIP (Project)") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:691:                            }, modifier = Modifier.weight(1f), colors = ButtonDefaults.buttonColors(containerColor = LoopixTheme.colors.surfaceHeader, contentColor = activeAccent)) { Text("Export Stems (WAV)") }
+app/src/main/java/com/example/ui/DawWorkspace.kt:695:                    Text("Settings: ${selectedFormat?.name}", color = activeAccent, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/ui/DawWorkspace.kt:698:                        Text("Sample Rate", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DawWorkspace.kt:699:                        Text(sampleRate, color = LoopixTheme.colors.textSecondary, modifier = Modifier.clickable { sampleRate = if (sampleRate == "48000 Hz") "44100 Hz" else "48000 Hz" })
+app/src/main/java/com/example/ui/DawWorkspace.kt:703:                            Text("Bit Depth", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DawWorkspace.kt:704:                            Text(bitDepth, color = LoopixTheme.colors.textSecondary, modifier = Modifier.clickable { bitDepth = if (bitDepth == "24-bit") "16-bit" else "24-bit" })
+app/src/main/java/com/example/ui/DawWorkspace.kt:709:                            Text("Bitrate", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DawWorkspace.kt:710:                            Text(bitrate, color = LoopixTheme.colors.textSecondary, modifier = Modifier.clickable { bitrate = if (bitrate == "320 kbps") "192 kbps" else if (bitrate == "192 kbps") "128 kbps" else "320 kbps" })
+app/src/main/java/com/example/ui/DawWorkspace.kt:714:                        Text("Normalize Audio", color = LoopixTheme.colors.textPrimary)
+app/src/main/java/com/example/ui/DawWorkspace.kt:715:                        Switch(checked = normalize, onCheckedChange = { normalize = it }, colors = SwitchDefaults.colors(checkedThumbColor = LoopixTheme.colors.active, checkedTrackColor = LoopixTheme.colors.active.copy(alpha = 0.5f)))
+app/src/main/java/com/example/ui/DawWorkspace.kt:738:                Text(if (selectedFormat != null) "Back" else "Cancel", color = LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:27:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:46:    Row(modifier = modifier.fillMaxSize().background(LoopixTheme.colors.background)) {
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:59:                            .background(LoopixTheme.colors.surfaceHeader, RoundedCornerShape(4.dp)),
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:64:                            color = LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:65:                            style = LoopixTheme.typography.labelSmall,
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:91:                                .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:92:                                .border(1.dp, LoopixTheme.colors.borderLight, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:96:                            Text("▶", color = LoopixTheme.colors.active)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:107:                                    val bg = if (isActive) LoopixTheme.colors.brand
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:108:                                             else if (isQueued) LoopixTheme.colors.active
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:120:                                        Text(clip.name, color = Color.White, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:128:                                            .background(LoopixTheme.colors.surfaceHeader.copy(alpha = 0.5f))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:132:                                        Text("▪", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:157:                                    .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:161:                                Text("Stop", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:170:                    Text("LIVE MIXER", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall, modifier = Modifier.padding(start = 60.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:186:                                    .background(LoopixTheme.colors.surface, RoundedCornerShape(4.dp)),
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:192:                                    Box(modifier = Modifier.fillMaxHeight().width(4.dp).background(LoopixTheme.colors.borderLight).align(Alignment.Center))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:213:                                                .background(LoopixTheme.colors.active, RoundedCornerShape(2.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:229:                .background(LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:232:            Text("PERFORMANCE FX", color = LoopixTheme.colors.brand, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:236:            Text("CUTOFF / RESONANCE", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:243:                    .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:244:                    .border(2.dp, LoopixTheme.colors.borderLight, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:261:                        drawLine(LoopixTheme.colors.borderLight.copy(alpha = 0.3f), Offset(w * i / 4, 0f), Offset(w * i / 4, h))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:262:                        drawLine(LoopixTheme.colors.borderLight.copy(alpha = 0.3f), Offset(0f, h * i / 4), Offset(w, h * i / 4))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:277:                        drawCircle(color = LoopixTheme.colors.brand, radius = 16.dp.toPx(), center = pos)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:285:            Text("QUANTIZATION", color = LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:295:                            .background(if (isActive) LoopixTheme.colors.brand else LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:299:                        Text(mode.label, color = if (isActive) Color.White else LoopixTheme.colors.textSecondary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:316:                        .background(LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:317:                        .border(1.dp, LoopixTheme.colors.borderLight, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:322:                    Text("BPM: ${bpm.toInt()}", color = LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:330:                        .background(if (isRecording) Color.Red else LoopixTheme.colors.surface)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:331:                        .border(1.dp, if (isRecording) Color.Red else LoopixTheme.colors.borderLight, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:336:                    Text("REC LIVE", color = if (isRecording) Color.White else LoopixTheme.colors.textPrimary, style = LoopixTheme.typography.labelSmall)
+app/src/main/java/com/example/performance/PerformanceWorkspace.kt:351:                Text("STOP ALL CLIPS", color = Color.White, style = LoopixTheme.typography.titleMedium)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MsegEnvelopeUI.kt:23:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MsegEnvelopeUI.kt:76:                    Text(if (mode == 0) "ADSR" else "MSEG", fontSize = 10.sp, color = if (mode == 1) activeAccent else LoopixTheme.colors.textSecondary)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MsegEnvelopeUI.kt:103:                    .border(1.dp, LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MsegEnvelopeUI.kt:104:                    .background(LoopixTheme.colors.background, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthFX.kt:19:import com.example.ui.theme.LoopixTheme
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthFX.kt:34:            .background(LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthFX.kt:35:            .border(1.dp, if (isActive) activeAccent.copy(alpha=0.5f) else LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthFX.kt:39:            Text(title, color = if (isActive) activeAccent else LoopixTheme.colors.textMuted, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:63:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:64:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:84:                        .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:85:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:99:                    Text("<", color = com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:104:                        .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:105:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:123:                        .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:124:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:138:                    Text(">", color = com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:169:                Text("WAVEFORM & MIX", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.SemiBold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:177:                        .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:178:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:253:                        color = com.example.ui.theme.LoopixTheme.colors.textSecondary.copy(alpha = 0.6f),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/MiniNovaSynthUI.kt:327:            Text("QUICK ADSR", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.SemiBold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:104:            .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:114:                    .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:156:                    .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:157:                    .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:191:                                color = if (active) activeAccent else com.example.ui.theme.LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:211:                    Text("KEY", color = if (isKeyboardVisible) activeAccent else com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:220:                    .background(com.example.ui.theme.LoopixTheme.colors.surface)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:297:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:298:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:417:                            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:418:                            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:481:                            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:482:                            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:550:                            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:551:                            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:586:                            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:587:                            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:635:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:636:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:700:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:701:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:765:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:766:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:801:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:802:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:853:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:854:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:868:                Text(name, color = if (isSel) accentColor else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.SemiBold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:885:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:886:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:900:                Text(name, color = if (isSel) accentColor else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.SemiBold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1083:                Text("WT POSITION SCAN", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1091:                    .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1092:                    .background(com.example.ui.theme.LoopixTheme.colors.background, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1137:                    color = com.example.ui.theme.LoopixTheme.colors.textPrimary.copy(alpha = 0.3f),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1209:                    .background(if (wtIndex == idx) accentColor.copy(alpha=0.3f) else com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1214:                Text(text = name, color = if (wtIndex == idx) accentColor else com.example.ui.theme.LoopixTheme.colors.textMuted, fontSize = 7.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1263:                    .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1278:            Text("WAVETABLE ANALYSIS", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(bottom = 2.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1282:                    .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1283:                    .background(com.example.ui.theme.LoopixTheme.colors.background, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1349:                    color = com.example.ui.theme.LoopixTheme.colors.textPrimary.copy(alpha = 0.5f),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1386:            modifier = Modifier.fillMaxWidth().height(28.dp).background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(8.dp)).clip(RoundedCornerShape(8.dp)),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1390:                Text("FILTER 1", color = if (activeTab == 0) activeAccent else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1394:                    Text("FILTER 2", color = if (activeTab == 1) activeAccent else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1401:                Text("ROUTING", color = if (activeTab == 2) activeAccent else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1432:                                    Text("ENABLE FILTER 2", color = com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1449:                                Text("ENABLE FILTER 2", color = com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1466:                            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1467:                            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp)).clip(RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1476:                                Text(modeStr, color = if (routing == index) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1489:                        colors = SliderDefaults.colors(thumbColor = activeAccent, activeTrackColor = activeAccent, inactiveTrackColor = com.example.ui.theme.LoopixTheme.colors.border)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1523:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1524:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1540:                Text(title, color = if (isSel) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1599:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1600:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1610:            Text("SPECTRUM CURVE VIEW", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1674:                    color = com.example.ui.theme.LoopixTheme.colors.textSecondary.copy(alpha = 0.12f),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1681:                    color = com.example.ui.theme.LoopixTheme.colors.textSecondary.copy(alpha = 0.12f),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1719:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1720:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1730:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1731:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1747:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1748:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1758:                        .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1759:                        .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1812:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1813:            .background(com.example.ui.theme.LoopixTheme.colors.background, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1897:                .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1898:                .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1911:                    Text("LFO ${i+1}", color = if (isSel) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 7.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1934:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1935:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1953:                Text(name, color = if (isSel) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 7.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1989:                .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:1997:                        .background(if (isSel) activeAccent else com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2005:                    Text(name, color = if (isSel) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 7.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2013:                .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2020:                    .background(if (isBipolar) activeAccent else com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2028:                Text(if (isBipolar) "BIPOLAR" else "UNIPOLAR", color = if (isBipolar) Color.White else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 7.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2191:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2192:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2216:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2217:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2241:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2242:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2266:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2267:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2416:                    .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2417:                    .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2425:                            color = com.example.ui.theme.LoopixTheme.colors.textPrimary, 
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2452:                            color = com.example.ui.theme.LoopixTheme.colors.textPrimary, 
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2521:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2522:            .background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(8.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2550:                    .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2567:                    Text("MONO", color = if (playModeIsMono == 1f) Color.Black else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2583:                    Text("POLY", color = if (playModeIsMono == 0f) Color.Black else com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2589:                    Text("LEGATO", color = com.example.ui.theme.LoopixTheme.colors.textPrimary, fontSize = 9.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2590:                    Text("Glide overlapping only", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 7.sp)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2674:                        .background(if (isSel) com.example.ui.theme.LoopixTheme.colors.surfaceHeader else com.example.ui.theme.LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2675:                        .border(1.dp, if (isSel) activeAccent else com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2705:                        .background(if (isSel) com.example.ui.theme.LoopixTheme.colors.surfaceHeader else com.example.ui.theme.LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2706:                        .border(1.dp, if (isSel) activeAccent else com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2731:                .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2732:                .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2749:                        color = com.example.ui.theme.LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2774:                        Text("No destinations mapped. Spin/Automate this macro in your DAW.", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2786:                                    .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:2825:                                            inactiveTrackColor = com.example.ui.theme.LoopixTheme.colors.border
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3025:                colors = ButtonDefaults.buttonColors(containerColor = com.example.ui.theme.LoopixTheme.colors.surfaceHeader),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3074:                colors = ButtonDefaults.buttonColors(containerColor = com.example.ui.theme.LoopixTheme.colors.surfaceHeader),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3079:                Text("EXPORT", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3084:                colors = ButtonDefaults.buttonColors(containerColor = com.example.ui.theme.LoopixTheme.colors.surfaceHeader),
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3089:                Text("IMPORT", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 8.sp, fontWeight = FontWeight.Bold)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3121:                    focusedContainerColor = com.example.ui.theme.LoopixTheme.colors.panelBackground,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3122:                    unfocusedContainerColor = com.example.ui.theme.LoopixTheme.colors.panelBackground,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3124:                    unfocusedBorderColor = com.example.ui.theme.LoopixTheme.colors.border
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3134:                modifier = Modifier.size(32.dp).background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3136:                Text("◀", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3142:                modifier = Modifier.size(32.dp).background(com.example.ui.theme.LoopixTheme.colors.panelBackground, RoundedCornerShape(4.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3144:                Text("▶", color = com.example.ui.theme.LoopixTheme.colors.textSecondary, fontSize = 9.sp)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3162:                        .background(if (isSelCat) activeAccent else com.example.ui.theme.LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3198:                            .background(if (isSel) com.example.ui.theme.LoopixTheme.colors.surfaceHeader else com.example.ui.theme.LoopixTheme.colors.panelBackground)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3199:                            .border(1.dp, if (isSel) activeAccent else com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3209:                                    color = if (isSel) activeAccent else com.example.ui.theme.LoopixTheme.colors.textPrimary,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3238:                                                .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(2.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3255:                                    color = if (isFav) activeAccent else com.example.ui.theme.LoopixTheme.colors.textSecondary,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3284:            containerColor = com.example.ui.theme.LoopixTheme.colors.background,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3336:            containerColor = com.example.ui.theme.LoopixTheme.colors.background,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3386:            containerColor = com.example.ui.theme.LoopixTheme.colors.background,
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3458:                                    .background(if (isSelS) activeAccent else com.example.ui.theme.LoopixTheme.colors.surfaceHeader)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3505:            .background(com.example.ui.theme.LoopixTheme.colors.surfaceHeader, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3506:            .border(1.dp, com.example.ui.theme.LoopixTheme.colors.border, RoundedCornerShape(6.dp))
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3516:                .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3554:                .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/plugins/synths/novasynth/ui/NovaSynthUI.kt:3591:                .background(com.example.ui.theme.LoopixTheme.colors.background)
+app/src/main/java/com/example/MainActivity.kt:100:      val activeTrackColor = activeTrack?.color ?: com.example.ui.theme.LoopixTheme.colors.brand

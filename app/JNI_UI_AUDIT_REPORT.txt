@@ -1,0 +1,76 @@
+LOOPIX DAW — JNI & UI SYNC BOTTLENECK REPORT
+
+====================================================
+JNI AUDIT
+
+Number of JNI calls generated when:
+- Turning an Oscillator knob slowly/rapidly (e.g. Cutoff, Volume): ~60 JNI calls per second (1 JNI set call per drag pixel update).
+- Turning a Studio FX knob or Macro knob slowly/rapidly: Uses `syncSynthToNative()` internally, invoking over 50 JNI calls per drag pixel! Results in over 3,000 JNI calls per second!!
+- Playing a single note (from keyboard UI): 2 JNI calls (1 `noteOn`, 1 `noteOff`).
+- Dragging finger across keyboard (Glide): Triggers a continuous storm of `noteOff` and `noteOn` pairs for every key boundary crossed, resulting in dozens of JNI calls per gesture.
+
+====================================================
+PARAMETER SYNC AUDIT
+
+When `syncSynthToNative($trackId)` is invoked, it transmits almost the entire state of the synthesizer back to the native layer. 
+Parameters transmitted per UI update via sync (in FX and ModMatrix routes):
+- 4 basic wave params (osc & sub shapes)
+- 4 mixer amounts (osc A/B/Sub/Noise volume)
+- 2 detune values
+- 3 noise traits
+- 7 filter traits (mode, cutoff, res, blend, routing)
+- 4 amp envelope traits (ADSR)
+- 2 main LFO traits
+- 16 FX routing queue pushes
+- 8 macro state push updates
+- N mod matrix route clears and adds
+This is massive over-communication.
+
+====================================================
+KEYBOARD GLIDE AUDIT
+
+Test: Finger Drag Across Keys
+- NoteOn Count: Fires on every new key entered.
+- NoteOff Count: Fires on every key exited.
+- Audio Events Generated: The audio engine processes Voice starts/stops dynamically on every pixel boundary transition between piano keys. 
+- Realtime Queue / JNI Calls: Very heavy traffic due to `noteOn()` / `noteOff()` JNI API hammering.
+- State Flow: Modifies `activePressedNotes` Map in Compose and emits out to `GlobalKeyboardState._perfActiveKeys.value`.
+
+====================================================
+COMPOSE AUDIT
+
+Recompositions when:
+- Turning a knob: The state for nearly all control values (e.g., `oscAVol`, `cutoff`, `m1`) is hoisted to the page composition root (`OscillatorsPage`, `FilterPage`, `MacrosPage`). When a knob modifies the value, the state changes globally for that page. This triggers full recomposition of the page 60 times a second during dragging.
+- Playing keyboard: Finger tracking adds and removes items in the `activePressedNotes` mutable state construct, which recomposes the entire `<FullscreenKeyboardPanel>` Canvas, plus global listeners on `GlobalKeyboardState`.
+- Opening Nova Synth & Switching Tabs: Moderate, builds the page hierarchy once.
+
+====================================================
+KNOB AUDIT
+
+Current knob update pathway:
+`DawKnob(Modifier.dawKnobInteraction(...))` captures pointer drag inputs. It translates raw pixel movement into unbounded `Float` offset and fires `onValueChange` callbacks.
+
+Why do some knobs (like FX and Macros) feel less responsive than Mixer Pan?
+1. The Mixer Pan knob fires a single `setTrackPan()` call that translates directly to a JNI update without allocating arrays.
+2. FX and Macro knobs invoke `NativeAudioEngine.syncSynthToNative()`, resulting in ~50 JNI crossings per pixel of drag motion!
+3. Hoisted State: The DAW knob relies on page-level hoisted `mutableStateOf` causing deep recomposition cycles upon drag, whereas decoupled UI frameworks would manage drag offset locally in the widget until drag-end.
+
+====================================================
+UI THREAD LOAD
+
+1. The UI Thread handles continuous polling of pointer changes (`detectDragGestures`).
+2. Main Thread handles high-frequency Recomposition, drawing hundreds of shapes via Canvas on full-page rebuilds.
+3. Coroutines are processing 60 FPS visual state analyzers on the `LaunchedEffect` (via `getSynthVisualState`).
+
+====================================================
+FINAL REPORT
+
+Top 5 UI bottlenecks: 
+1. `syncSynthToNative()` being called in real-time UI callbacks (`NovaSynthFX.kt`, `MacrosPage`). 
+2. JNI Flood caused by full-state dispatching instead of delta/diff updates. 
+3. Recomposition Storms: State variables built at the page level force the entire container to recompose on every pixel. 
+4. `<FullscreenKeyboardPanel>` tracking logic issuing brute-force `noteOff` / `noteOn` across gliding keys.
+5. `GlobalKeyboardState` updating Flow instances that leak into active UI listeners.
+
+Most likely cause of remaining Nova Synth responsiveness issues:
+The unoptimized use of `syncSynthToNative()` in Studio FX and ModMatrix drag callbacks is bottlenecking the UI Thread with thousands of redundant bindings and Java->C++ JNI Jumps.

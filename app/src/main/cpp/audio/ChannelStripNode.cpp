@@ -1,0 +1,1 @@
+#include "ChannelStripNode.h"

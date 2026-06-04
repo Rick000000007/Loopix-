@@ -1,0 +1,8 @@
+{
+  "name": "Loopix Android OpenSource DAW",
+  "description": "A high-performance, low-latency native audio engine foundation for Android DAWs using Oboe and C++ real-time callbacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
